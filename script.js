@@ -88,7 +88,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const msg = document.getElementById('cMsg').value.trim();
     const body = `${msg}\n\n- ${name} (${email})`;
     window.location.href =
-      'mailto:chetansv.xworkz@gmail.com?subject=' + encodeURIComponent(subject) +
+      'mailto:chetansv21@gmail.com?subject=' + encodeURIComponent(subject) +
       '&body=' + encodeURIComponent(body);
   });
 });0
